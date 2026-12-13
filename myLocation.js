@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentDDString = "";
 
   function toDMS(deg, isLat) {
-    console.log("toDMS...")
+    console.log("test2 toDMS...")
     const dir = deg >= 0 ? (isLat ? "N" : "E") : (isLat ? "S" : "W");
     const abs = Math.abs(deg);
     const d = Math.floor(abs);
